@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rayad Hassin Khan - Professional Web Developer portfolio. Exploring futuristic, responsive, and premium web design architectures.">
+    <title>Rayad Hassin Khan | Web Developer</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,15 85,35 85,75 50,95 15,75 15,35' fill='%2305050a' stroke='%2300f0ff' stroke-width='8' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%23ff9d00'/%3E%3C/svg%3E">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- 1. LANDING HACKING / DECRYPTION MINI-GAME -->
+    <!-- ========================================== -->
+    <div id="game-container">
+        <div class="hud-frame">
+            <div class="hud-header">
+                <div class="hud-blink-dot"></div>
+                <span class="hud-title">SYSTEM DECRYPTION MANDATORY</span>
+                <span class="hud-serial">RHK_SEC_502</span>
+            </div>
+            
+            <div class="hud-body">
+                <h2>DECRYPT SECURITY FIREWALL</h2>
+                <p class="game-instruction">
+                    Stabilize the <span class="highlight">5 pulsing quantum core nodes</span> drifting below to decrypt the terminal and gain entry. Or bypass if urgent.
+                </p>
+                
+                <!-- Game Canvas -->
+                <div class="canvas-wrapper">
+                    <canvas id="game-canvas"></canvas>
+                </div>
+                
+                <div class="hud-status-panel">
+                    <div class="status-row">
+                        <span>FIREWALL STABILITY:</span>
+                        <span id="firewall-status" class="alert-text">COMPROMISED (LOCKED)</span>
+                    </div>
+                    <div class="status-row">
+                        <span>DECRYPTION PROGRESS:</span>
+                        <span id="progress-percentage">0%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+                
+                <div class="hud-actions">
+                    <button id="skip-btn" class="hud-button secondary-btn">BYPASS FIREWALL</button>
+                </div>
+            </div>
+            <div class="hud-footer">
+                <span>CONNECTING ON PORT // 443</span>
+                <span>SECURE TRANSMISSION SEC-128</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. MAIN PORTFOLIO INTERFACE -->
+    <!-- ========================================== -->
+    <div id="portfolio-container" class="hidden">
+        <!-- Floating Canvas Background -->
+        <canvas id="bg-canvas"></canvas>
+        
+        <!-- Scanline Overlay -->
+        <div class="scanlines"></div>
+
+        <!-- ================= HEADER / NAV ================= -->
+        <header id="main-header">
+            <div class="header-logo">
+                <a href="#hero" class="logo-text">RHK<span>//</span>SYSTEM</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active" data-sec="hero">01. CORE</a>
+                <a href="#about" class="nav-item" data-sec="about">02. IDENTITY</a>
+                <a href="#skills" class="nav-item" data-sec="skills">03. SPECS</a>
+                <a href="#projects" class="nav-item" data-sec="projects">04. ARCHIVES</a>
+                <a href="#services" class="nav-item" data-sec="services">05. SERVICES</a>
+                <a href="#timeline" class="nav-item" data-sec="timeline">06. CHRONICLES</a>
+                <a href="#contact" class="nav-item" data-sec="contact">07. SIGNAL</a>
+            </nav>
+            <div class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#hero" class="mobile-nav-item" data-sec="hero">01. CORE</a>
+            <a href="#about" class="mobile-nav-item" data-sec="about">02. IDENTITY</a>
+            <a href="#skills" class="mobile-nav-item" data-sec="skills">03. SPECS</a>
+            <a href="#projects" class="mobile-nav-item" data-sec="projects">04. ARCHIVES</a>
+            <a href="#services" class="mobile-nav-item" data-sec="services">05. SERVICES</a>
+            <a href="#timeline" class="mobile-nav-item" data-sec="timeline">06. CHRONICLES</a>
+            <a href="#contact" class="mobile-nav-item" data-sec="contact">07. SIGNAL</a>
+        </div>
+
+        <main>
+            <!-- ================= HERO SECTION ================= -->
+            <section id="hero" class="section-container active">
+                <div class="hero-content">
+                    <div class="cyber-badge animate-fade">SYSTEM ONLINE // AGENT ACTIVE</div>
+                    <h1 class="glitch-text" data-text="RAYAD HASSIN KHAN">RAYAD HASSIN KHAN</h1>
+                    <div class="hero-subtitle-container">
+                        <span class="sub-prefix">//</span>
+                        <h3 class="hero-subtitle">Web Developer & Solutions Engineer</h3>
+                    </div>
+                    <p class="hero-desc">
+                        Designing responsive, user-friendly digital systems. Focused on high-performance integrations, customized architectures, and clean database engineering.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="hud-button primary-btn" id="btn-initiate">INITIATE PROTOCOL</a>
+                        <a href="#projects" class="hud-button secondary-btn" id="btn-explore">EXPLORE ARCHIVES</a>
+                    </div>
+                </div>
+                <div class="hero-indicators">
+                    <div class="ind-box">
+                        <span class="ind-val">ACTIVE</span>
+                        <span class="ind-label">STATUS</span>
+                    </div>
+                    <div class="ind-box">
+                        <span class="ind-val">5.0.1</span>
+                        <span class="ind-label">BUILD</span>
+                    </div>
+                    <div class="ind-box">
+                        <span class="ind-val">DHAKA</span>
+                        <span class="ind-label">LOC</span>
+                    </div>
+                </div>
+                <div class="scroll-arrow">
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                    <span class="text">SCROLL TO ANALYZE</span>
+                </div>
+            </section>
+
+            <!-- ================= ABOUT ME / IDENTITY ================= -->
+            <section id="about" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">02 /</span>
+                    <h2 class="section-title">OPERATIVE IDENTITY</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="profile-card-wrapper">
+                        <div class="profile-card">
+                            <div class="profile-avatar-container">
+                                <img src="assets/rayadhk.jpg" alt="Rayad Hassin Khan Cyber Avatar" class="profile-avatar">
+                                <div class="avatar-overlay"></div>
+                            </div>
+                            <div class="profile-data">
+                                <div class="data-row">
+                                    <span class="label">OPERATIVE:</span>
+                                    <span class="val">Rayad Hassin Khan</span>
+                                </div>
+                                <div class="data-row">
+                                    <span class="label">SPECIALIZATION:</span>
+                                    <span class="val">Web Applications</span>
+                                </div>
+                                <div class="data-row">
+                                    <span class="label">EXPERIENCE CORE:</span>
+                                    <span class="val">Full-Stack Solutions</span>
+                                </div>
+                                <div class="data-row">
+                                    <span class="label">AVAILABILITY:</span>
+                                    <span class="val text-glow-cyan">FOR CONTRACT / PROJECTS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-narrative">
+                        <h3 class="narrative-title">MERGING SYSTEM LOGIC WITH MODERN INTERFACES</h3>
+                        <p class="narrative-text">
+                            I am a dedicated web developer focused on building responsive, user-friendly websites and web applications. Combining logic-driven backend architectures with fluid, responsive frontends is my primary design ethos.
+                        </p>
+                        <p class="narrative-text">
+                            From custom WooCommerce platforms to restaurant portals and complex API-based solutions, I construct secure, clean interfaces that ensure top-tier cross-browser compatibility and mobile-first compliance.
+                        </p>
+                        
+                        <div class="spec-grid">
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                </div>
+                                <div class="spec-info">
+                                    <h4>Responsive Architecture</h4>
+                                    <p>Pixel-perfect layouts across absolute viewports</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                </div>
+                                <div class="spec-info">
+                                    <h4>Commercial Flow</h4>
+                                    <p>Robust e-commerce design and transactional setups</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                                </div>
+                                <div class="spec-info">
+                                    <h4>Relational Databases</h4>
+                                    <p>Structured MySQL processing and secure logic loops</p>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v1"/><path d="M18 8h4a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-4"/><path d="M22 12h-4"/></svg>
+                                </div>
+                                <div class="spec-info">
+                                    <h4>API Interconnect</h4>
+                                    <p>Seamless data-driven integrations using JSON feeds</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SKILLS / SPECS ================= -->
+            <section id="skills" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">03 /</span>
+                    <h2 class="section-title">TECHNICAL SPECIFICATIONS</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="skills-intro">
+                    <p>Core development technologies, tools, and platforms mapped by operational efficiency.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Category 1: Frontend Core -->
+                    <div class="skill-category-card">
+                        <h3><span class="cat-indicator">[F-CORE]</span> FRONTEND FRAMEWORK</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">HTML / CSS</span>
+                                    <span class="skill-val">95%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Bootstrap</span>
+                                    <span class="skill-val">90%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Tailwind CSS / DaisyUI</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">JavaScript (ES6+) / jQuery</span>
+                                    <span class="skill-val">88%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Backend & DB -->
+                    <div class="skill-category-card">
+                        <h3><span class="cat-indicator">[B-LOGIC]</span> SYSTEM INTERACTION</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">PHP Core</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">MySQL Query Architecture</span>
+                                    <span class="skill-val">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Node.js Frameworks</span>
+                                    <span class="skill-val">75%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">JSON APIs Integration</span>
+                                    <span class="skill-val">82%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="82%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: CMS & Deployment -->
+                    <div class="skill-category-card">
+                        <h3><span class="cat-indicator">[C-ENGINE]</span> CMS & DEPLOYMENT</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">WordPress Integration</span>
+                                    <span class="skill-val">90%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">WooCommerce Architecture</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">cPanel Admin Controls</span>
+                                    <span class="skill-val">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Git & GitHub Pipelines</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-bar" data-width="85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= PROJECTS / ARCHIVES ================= -->
+            <section id="projects" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">04 /</span>
+                    <h2 class="section-title">PROJECT ARCHIVES</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="projects-nav">
+                    <button class="filter-btn active" data-filter="all">ALL DEPLOYMENTS</button>
+                    <button class="filter-btn" data-filter="backend">BACKEND SYSTEMS</button>
+                    <button class="filter-btn" data-filter="frontend">FRONTEND INTERFACES</button>
+                    <button class="filter-btn" data-filter="cms">CMS & COMMERCE</button>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid-container">
+                    <!-- Project 1: Restaurant -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_restaurant.png" alt="Restaurant Web Portal" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// PROTOCOL ACTIVE</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-01</span>
+                            <h3>Premium Restaurant Website</h3>
+                            <p>Featuring active menu grids, custom reservation systems, smooth scrolling visuals, and relational database handling.</p>
+                            <div class="tech-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">jQuery</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: WooCommerce -->
+                    <div class="project-card" data-category="cms">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_ecommerce.png" alt="WooCommerce Store Mockup" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// SYSTEMS ONLINE</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-02</span>
+                            <h3>WooCommerce Custom Portal</h3>
+                            <p>A bespoke e-commerce store with custom theme layouts, product catalogs, interactive cart panels, and checkout integration.</p>
+                            <div class="tech-tags">
+                                <span class="tag">WordPress</span>
+                                <span class="tag">WooCommerce</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Git</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: API Dashboard -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_dashboard.png" alt="API Integrated App Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// PIPELINES SYNCED</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-03</span>
+                            <h3>JSON API Dashboard</h3>
+                            <p>Data-driven portal rendering dynamic indicators from JSON feeds, utilizing modern asynchronous pipelines and storage logic.</p>
+                            <div class="tech-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">JSON APIs</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">DaisyUI</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: News Portal -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-img-wrapper">
+                            <!-- Reusing generated dashboard image with custom color filters -->
+                            <img src="assets/project_dashboard.png" style="filter: hue-rotate(90deg);" alt="News Portal Dashboard" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// STREAMING DATA</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-04</span>
+                            <h3>Dynamic News Platform</h3>
+                            <p>A full-featured news portal with secure editor panels, tag categorization systems, database searches, and caching pipelines.</p>
+                            <div class="tech-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">cPanel</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Blog Platform -->
+                    <div class="project-card" data-category="cms">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_ecommerce.png" style="filter: hue-rotate(240deg);" alt="WordPress Blog Platform" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// FEED DEPLOYED</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-05</span>
+                            <h3>WordPress Custom Blog</h3>
+                            <p>Custom theme developed from scratch, featuring dynamic post structures, SEO-oriented markup, and lightning-fast load scores.</p>
+                            <div class="tech-tags">
+                                <span class="tag">WordPress</span>
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">Git</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Custom Portfolio -->
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_restaurant.png" style="filter: hue-rotate(180deg);" alt="Custom Personal Portfolio Website" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-project">// HACK DETECTED</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-num-tag">RHK-06</span>
+                            <h3>Futuristic Portfolio Terminal</h3>
+                            <p>An immersive digital environment with integrated audio synthesis, particle physics simulation, and custom CSS architectures.</p>
+                            <div class="tech-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Canvas</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="hud-link" onclick="event.preventDefault(); return false;">ACCESS FILES</a>
+                                <a href="#" class="hud-link secondary" onclick="event.preventDefault(); return false;">PREVIEW LIVE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SERVICES ================= -->
+            <section id="services" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">05 /</span>
+                    <h2 class="section-title">OPERATIONAL SERVICES</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="srv-icon"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        </div>
+                        <h3>Full Stack System Engineering</h3>
+                        <p>Constructing scalable applications combining custom HTML/CSS frontends, responsive Bootstrap/Tailwind interfaces, modular JavaScript, PHP backend routines, and secure MySQL storage engines.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="srv-icon"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Custom CMS & WooCommerce</h3>
+                        <p>Designing dynamic, editable WordPress platforms and tailored WooCommerce architectures. Offering specialized theme creation, custom post setups, secure transaction interfaces, and custom plugins.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="srv-icon"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+                        </div>
+                        <h3>REST API & Data Architecture</h3>
+                        <p>Integrating third-party APIs and custom JSON structures into unified web systems. Supporting asynchronous frontend fetching (jQuery AJAX / ES6 fetch), data sanitization, and responsive mapping.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="srv-icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3>Deployment & Control Panel Ops</h3>
+                        <p>Coordinating live web launches, securing domains, setting up custom web environments via cPanel management, managing database tables, SSL protocols, and managing Git/GitHub tracking systems.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= TIMELINE / CHRONICLES ================= -->
+            <section id="timeline" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">06 /</span>
+                    <h2 class="section-title">DEVELOPMENT CHRONICLES</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="timeline-intro">
+                    <p>Tracing the phases of my technological growth, practical execution, and continuous optimization pipelines.</p>
+                </div>
+                
+                <div class="timeline-wrapper">
+                    <div class="timeline-path">
+                        <div class="timeline-progress-beam" id="timeline-beam"></div>
+                    </div>
+                    
+                    <div class="timeline-nodes">
+                        <!-- Node 1 -->
+                        <div class="timeline-node" data-node="1">
+                            <div class="node-marker"></div>
+                            <div class="node-content">
+                                <span class="node-meta">PHASE 01 // FOUNDATIONAL SPECS</span>
+                                <h4>Interface Engineering Basics</h4>
+                                <p>Mastered advanced structural layout standards utilizing semantic HTML5 and custom CSS layouts. Integrated responsive grids through Bootstrap, constructing clean static restaurant and portfolio wireframes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Node 2 -->
+                        <div class="timeline-node" data-node="2">
+                            <div class="node-marker"></div>
+                            <div class="node-content">
+                                <span class="node-meta">PHASE 02 // INTERACTION & DYNAMICS</span>
+                                <h4>Dynamic Client-Side Routing</h4>
+                                <p>Incorporated JavaScript and jQuery scripting to handle asynchronous browser events. Engineered custom user interactions, mobile view toggles, and data bindings via local storage and JSON files.</p>
+                            </div>
+                        </div>
+
+                        <!-- Node 3 -->
+                        <div class="timeline-node" data-node="3">
+                            <div class="node-marker"></div>
+                            <div class="node-content">
+                                <span class="node-meta">PHASE 03 // FULL STACK CORE</span>
+                                <h4>Relational Logic Systems</h4>
+                                <p>Expanded into server-side programming using PHP and MySQL query pipelines. Designed news portals and restaurant ordering forms with backend sanitization, form validation, and relational database records.</p>
+                            </div>
+                        </div>
+
+                        <!-- Node 4 -->
+                        <div class="timeline-node" data-node="4">
+                            <div class="node-marker"></div>
+                            <div class="node-content">
+                                <span class="node-meta">PHASE 04 // ENTERPRISE CMS & DEPLOY</span>
+                                <h4>Platform Deployment & Pipelines</h4>
+                                <p>Integrated custom theme engineering into WordPress, implementing online WooCommerce stores. Configured deployment routines using Git, GitHub version controls, and cPanel administrative setups.</p>
+                            </div>
+                        </div>
+
+                        <!-- Node 5 -->
+                        <div class="timeline-node" data-node="5">
+                            <div class="node-marker"></div>
+                            <div class="node-content">
+                                <span class="node-meta">PHASE 05 // SYSTEM MATURATION</span>
+                                <h4>Performance Optimization</h4>
+                                <p>Refining execution performance, securing web requests, incorporating asynchronous Node.js modules, and exploring advanced animation pipelines (Canvas particle physics & customized browser visual environments).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= CONTACT / SIGNAL ================= -->
+            <section id="contact" class="section-container">
+                <div class="section-header">
+                    <span class="section-num">07 /</span>
+                    <h2 class="section-title">SECURE TRANSMISSION</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="terminal-info-panel">
+                        <div class="panel-header">
+                            <span class="panel-dot"></span>
+                            <span class="panel-title">TERMINAL DATA</span>
+                        </div>
+                        <div class="panel-body">
+                            <p class="panel-log-line">// LOCAL TIME: <span id="terminal-time">21:56:49</span></p>
+                            <p class="panel-log-line">// SIGNAL STRENGTH: <span class="text-glow-cyan">OPTIMAL</span></p>
+                            <p class="panel-log-line">// ENCRYPTION TYPE: SHA-256</p>
+                            <p class="panel-log-line">// NETWORK STATUS: ACTIVE</p>
+                            
+                            <div class="terminal-text-box">
+                                <p>Use this terminal to submit a direct message. Input your details to establish a secure link. Typing within inputs generates mechanical audio feedback.</p>
+                            </div>
+                            
+                            <div class="direct-channels">
+                                <h4>Alternative Communication Vectors:</h4>
+                                <p><span>EMAIL:</span> <a href="mailto:rahin0191@gmail.com" class="hud-link text-glow-cyan">rahin0191@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="terminal-form-wrapper">
+                        <form id="secure-contact-form" class="terminal-form" onsubmit="event.preventDefault(); return false;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name-input">OPERATIVE IDENTIFIER [NAME]</label>
+                                    <input type="text" id="name-input" placeholder="e.g. AGENT SMITH" required autocomplete="off">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email-input">SIGNAL RESPONSE BAND [EMAIL]</label>
+                                    <input type="email" id="email-input" placeholder="e.g. smith@net.com" required autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject-input">MESSAGE PROTOCOL SUBJECT</label>
+                                <input type="text" id="subject-input" placeholder="e.g. REST WEBSITE CONTRACT" required autocomplete="off">
+                            </div>
+                            <div class="form-group">
+                                <label for="message-input">TRANSMISSION CONTENT [ENCRYPTED DATA]</label>
+                                <textarea id="message-input" rows="6" placeholder="TYPE DECRYPTED MESSAGE HERE..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" id="submit-btn" class="hud-button primary-btn full-width">TRANSMIT PACKET</button>
+                        </form>
+                        
+                        <div id="form-overlay" class="hidden">
+                            <div class="loading-spinner"></div>
+                            <p id="overlay-status-text">TRANSMITTING PACKETS...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= FOOTER & SOCIALS ================= -->
+        <footer id="main-footer">
+            <div class="footer-socials">
+                <a href="https://github.com/rayadkhan001" target="_blank" class="social-icon-link" aria-label="GitHub Profile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="mailto:rahin0191@gmail.com" class="social-icon-link" aria-label="Direct Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+            
+            <div class="footer-readout">
+                <span class="readout-item">PING: <span id="ping-time">21ms</span></span>
+                <span class="readout-item">VER: 5.0.1</span>
+                <span class="readout-item">SYS: ACTIVE</span>
+            </div>
+            
+            <p class="footer-copy">© 2026 RAYAD HASSIN KHAN. ALL PROTOCOLS RESERVED. DESIGNED FOR FUTURISTIC WEBSPACE.</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
